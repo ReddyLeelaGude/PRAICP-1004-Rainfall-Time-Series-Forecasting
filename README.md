@@ -77,20 +77,6 @@ Model performance is evaluated using:
 - 12-month highest daily rainfall forecasting using Random Forest.
 - Forecast visualization and business insights.
 
-## Project Structure
-
-```text
-Rainfall-Time-Series-Forecasting/
-│
-├── PRAICP_1004_Rainfall_TS_Forecasting.ipynb
-├── README.md
-├── requirements.txt
-└── Data/
-    ├── rainfall-monthly-total.csv
-    ├── rainfall-monthly-highest-daily-total.csv
-    └── rainfall-monthly-number-of-rain-days.csv
-```
-
 ## How to Run
 
 1. Clone this repository.
